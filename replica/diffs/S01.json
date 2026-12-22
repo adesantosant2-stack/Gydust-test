@@ -1,0 +1,41 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 288,
+    "height": 512
+  },
+  "clone": {
+    "width": 780,
+    "height": 1688
+  },
+  "compared_at": {
+    "width": 288,
+    "height": 512
+  },
+  "height_delta_pct": 21.7,
+  "score": 23.9,
+  "verdict": "different",
+  "regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 288,
+      "h": 512,
+      "cells": 182,
+      "where": "middle centre"
+    },
+    {
+      "x": 72,
+      "y": 96,
+      "w": 96,
+      "h": 24,
+      "cells": 4,
+      "where": "top centre"
+    }
+  ],
+  "files": {
+    "original": "replica/screens/S01-original.png",
+    "clone": "replica/clone-screens/S01.png"
+  },
+  "diff_image": "replica/diffs/S01.png"
+}

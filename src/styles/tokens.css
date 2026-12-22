@@ -1,0 +1,46 @@
+/* Gydust design tokens. Source of values: replica/design/tokens.json.
+   Components use var(--role) only, never raw hex. */
+:root {
+  color-scheme: dark;
+  --bg: #0e1014;
+  --surface: #171a21;
+  --surface-2: #1f232c;
+  --border: #2a303c;
+  --border-input: #4a5366;
+  --text: #f3f5f9;
+  --text-muted: #a5adbd;
+  --accent: #ffb224;
+  --accent-hover: #ffc14d;
+  --on-accent: #1c1300;
+  --danger: #ff6b6b;
+  --success: #3ddc97;
+  --warning: #f6c453;
+  --overlay: #05070a99;
+
+  --font: system-ui, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --fs-xs: 12px;   --lh-xs: 16px;
+  --fs-sm: 14px;   --lh-sm: 20px;
+  --fs-md: 16px;   --lh-md: 24px;
+  --fs-lg: 20px;   --lh-lg: 26px;
+  --fs-xl: 28px;   --lh-xl: 34px;
+  --fs-2xl: 40px;  --lh-2xl: 46px;
+  --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700;
+
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px; --sp-10: 40px; --sp-12: 48px;
+
+  --radius-sm: 6px; --radius-md: 10px; --radius-lg: 16px; --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.35);
+  --shadow-md: 0 6px 20px rgba(0,0,0,.45);
+
+  --motion-fast: 120ms ease-out;
+  --motion-base: 200ms ease-out;
+  --motion-slow: 320ms ease-out;
+
+  --max-w: 1160px;
+  --narrow-w: 720px;
+  --nav-h: 64px;
+  --topbar-h: 56px;
+  --touch: 44px;
+}

@@ -1,0 +1,30 @@
+feature,area,priority,original,clone,notes
+"Browse home sections (trending, popular this season, top rated)",catalog,must,yes,yes,AniList public catalogue
+Catalog metadata from a public anime API,catalog,must,yes,yes,AniList GraphQL with no key; cached 10 minutes
+Search anime by title,search,must,yes,yes,
+Filter search by genre,search,must,yes,yes,
+"Anime detail (cover, score, synopsis, genres, status, episodes)",detail,must,yes,yes,
+Episode list with numbering,detail,must,yes,yes,
+Video player for an episode,player,must,yes,yes,plays only sources the user adds (HLS m3u8 via hls.js; mp4; webm; local file for the session)
+Indonesian language interface,localisation,must,yes,yes,
+Watch history,history,must,yes,yes,
+Continue watching with saved position,history,must,yes,yes,saves every 4 s and on pause/leave
+Follow anime (watchlist),watchlist,must,yes,yes,
+Airing schedule by day,schedule,should,yes,yes,grouped by the device's local weekday and time
+Updates list for followed anime,updates,should,yes,yes,
+In-app notification bell with new-episode count,updates,should,yes,yes,
+Mark episode watched or unwatched,history,should,yes,yes,
+Save episode source for later (offline shelf),offline,should,yes,partial,keeps title and link only; the video is not cached in the app
+Autoplay next episode,player,could,yes,yes,
+Export and import personal data,settings,could,no,yes,added by this clone
+Watch without ads or an account,onboarding,must,no,yes,fix from feedback: ad-unlocked episodes and premium complaints
+Clear player error with retry instead of endless buffering,player,should,no,yes,fix from feedback: infinite buffering reviews
+Backup restores progress after reinstall,settings,should,no,yes,fix from feedback: progress lost on logout or update
+Data stays on the device,privacy,must,no,yes,fix: only the public AniList read leaves the phone
+Sign up with email or Google,account,must,yes,skip,personal local app has no account or server
+Cloud sync across devices,account,should,yes,skip,no server in a personal local app
+Premium subscription and in-app purchases,payments,should,yes,skip,no payments in a personal app
+Ads and ad-unlock keys,monetisation,must,yes,skip,no ads in a personal app
+Wibugem minigame coins and dungeon,monetisation,could,yes,skip,gamified coin sink not part of watching
+Global chat clans and wallpapers,social,could,yes,skip,social network needs their users
+Anime catalogue video files and Indonesian subtitles,content,must,yes,skip,licensed content owned by the original; the user adds own sources

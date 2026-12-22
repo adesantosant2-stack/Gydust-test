@@ -1,0 +1,33 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 288,
+    "height": 512
+  },
+  "clone": {
+    "width": 780,
+    "height": 1688
+  },
+  "compared_at": {
+    "width": 288,
+    "height": 512
+  },
+  "height_delta_pct": 21.7,
+  "score": 25.6,
+  "verdict": "different",
+  "regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 288,
+      "h": 512,
+      "cells": 189,
+      "where": "middle centre"
+    }
+  ],
+  "files": {
+    "original": "replica/screens/S02-original.png",
+    "clone": "replica/clone-screens/S02.png"
+  },
+  "diff_image": "replica/diffs/S02.png"
+}

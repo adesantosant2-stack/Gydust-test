@@ -1,0 +1,17 @@
+{
+  "avoid": ["Wibuku", "Wibuku Developer"],
+  "google_play": {
+    "title": "Gydust: daftar tonton pribadi",
+    "short_description": "Catat anime yang kamu ikuti dan putar video dari sumbermu sendiri.",
+    "full_description": "Gydust adalah aplikasi pribadi untuk mencatat dan menonton anime dari sumber video milikmu sendiri.\n\nKatalog dan jadwal rilis diambil dari data publik AniList: judul populer, skor, genre, daftar episode, dan jadwal tujuh hari ke depan dalam zona waktu perangkatmu.\n\nFitur:\n- Cari judul atau pilih genre\n- Ikuti anime dan lihat episode barunya di halaman Pembaruan\n- Lanjut menonton: posisi tersimpan tiap beberapa detik\n- Tambahkan satu atau beberapa tautan video per episode (HLS .m3u8 atau .mp4) dan pilih file dari perangkat\n- Tandai episode selesai, riwayat, dan rak offline untuk menyimpan tautan\n- Ekspor dan impor seluruh data sebagai satu file JSON\n\nNonton tanpa iklan, tanpa akun, dan tanpa langganan. Semua data tersimpan di perangkat ini; aplikasi hanya membaca katalog publik dari AniList.\n\nGydust tidak menyediakan file video anime. Pakai sumber yang kamu punya hak untuk tonton.",
+    "whats_new": "Rilis pertama untuk pemakaian pribadi."
+  },
+  "app_store": {
+    "name": "Gydust: daftar tonton",
+    "subtitle": "Catat dan putar anime milikmu",
+    "promotional_text": "Katalog rapi, posisi tonton tersimpan, tanpa iklan dan tanpa akun.",
+    "description": "Gydust membantu kamu mencatat anime yang diikuti dan memutar video dari sumbermu sendiri.\n\nKatalog dan jadwal dari data publik AniList. Tambahkan tautan video per episode, tandai episode selesai, dan lanjutkan dari posisi terakhir. Tidak ada iklan, akun, atau langganan; data tinggal di perangkatmu.\n\nGydust tidak menyediakan file video. Pakai sumber yang kamu punya hak untuk tonton.",
+    "keywords": "watchlist,jadwal rilis,episode,pemutar video,sub indo,riwayat,offline",
+    "whats_new": "Rilis pertama."
+  }
+}
